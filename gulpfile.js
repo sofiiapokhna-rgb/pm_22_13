@@ -68,7 +68,7 @@ function watchFiles() {
 }
 
 exports.default = gulp.series(
-    gulp.parallel(HTML, buildStyles, scripts, images),
+    gulp.parallel(HTML, buildStyles, scripts, images, bootstrapCSS, bootstrapJS),
     watchFiles
 );
 

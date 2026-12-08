@@ -6,7 +6,7 @@
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 body {
@@ -21,7 +21,19 @@ body {
     width: $page-width;
     margin: auto;
     background-color: $white;
-    box-shadow: 0 15px 30px gray;
+    box-shadow: 0 15px 30px $gray;
+    
+    > .row > .col-8 {
+        flex: 0 0 62%;
+        max-width: 62%;
+        padding: 0;
+        
+    }
+
+    > .row > .col-4 {
+        flex: 0 0 38%;
+        max-width: 38%;
+    }
 }
 
 h2 {

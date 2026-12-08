@@ -4,14 +4,14 @@
 .contacts {
     background-color: $black;
     color: $white;
-    padding: $space * 2 30px;
+    padding: ($space * 2) 45px ($space * 2) 42px;
     display: flex;
     justify-content: space-between;
     margin-left: 11px;
 
     h3 {
         font-family: $font-poppins;
-        font-size: 14px;
+        font-size: 15px;
         font-weight: 400;
         margin: 0 0 5px;
     }

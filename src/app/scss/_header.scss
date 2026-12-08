@@ -31,7 +31,7 @@
     .photo {
         position: absolute;
         width: 270px;
-        height: 273px;
+        height: 263px;
         top: 10px;
         right: 75px;
         object-fit: cover;
@@ -41,7 +41,7 @@
         position: absolute;
         width: 32px;
         height: 32px;
-        background-color: black;
+        background-color: $pure-black;
         right: 18px;
         top: 177px;
         z-index: 2;
