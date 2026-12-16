@@ -9,12 +9,13 @@
     h1 {
         font-family: $font-montserrat;
         font-size: 56px;
-        font-weight: 500;
         line-height: 1.1;
         text-transform: uppercase;
+        font-weight: 700;
+        width: min-content; // кожне слово імені з нового рядка
 
-        span {
-            font-weight: 700;
+        &::first-line {
+            font-weight: 500;
         }
     }
 
@@ -43,7 +44,7 @@
         height: 32px;
         background-color: $pure-black;
         right: 18px;
-        top: 177px;
+        top: 169px;
         z-index: 2;
     }
 

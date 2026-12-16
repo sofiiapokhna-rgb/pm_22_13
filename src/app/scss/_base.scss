@@ -22,12 +22,11 @@ body {
     margin: auto;
     background-color: $white;
     box-shadow: 0 15px 30px $gray;
-    
+
     > .row > .col-8 {
         flex: 0 0 62%;
         max-width: 62%;
         padding: 0;
-        
     }
 
     > .row > .col-4 {
@@ -38,4 +37,42 @@ body {
 
 h2 {
     @extend %section-title;
+}
+
+// Лабораторна 4: стрілки та приховування блоків
+.section h2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.toggle-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 16px;
+    height: 24px;
+    padding: 0;
+    background: none;
+    border: 0;
+    color: $black;
+    cursor: pointer;
+}
+
+.arrow {
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg); // стрілка вниз
+    transition: transform 0.2s;
+
+    &.is-rotated {
+        transform: rotate(-135deg); // стрілка вгору
+    }
+}
+
+.is-hidden {
+    display: none;
 }
