@@ -65,10 +65,11 @@ function watchFiles() {
     gulp.watch('src/app/scss/**/*.scss', gulp.series(buildStyles, reload));
     gulp.watch('src/app/js/**/*.js', gulp.series(scripts, reload));
     gulp.watch('src/app/imgs/**/*', images).on('change', browserSync.reload);
+    gulp.watch('src/app/data.json', gulp.series(data, reload));
 }
 
 exports.default = gulp.series(
-    gulp.parallel(HTML, buildStyles, scripts, images, bootstrapCSS, bootstrapJS),
+    gulp.parallel(HTML, buildStyles, scripts, images, data, bootstrapCSS, bootstrapJS),
     watchFiles
 );
 
@@ -82,3 +83,8 @@ function bootstrapJS() {
         .pipe(gulp.dest('dist/js'));
 }
 exports.buildStyles = buildStyles;
+
+function data() {
+    return gulp.src('src/app/data.json')
+        .pipe(gulp.dest('dist/'));
+}
